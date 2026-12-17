@@ -1,9 +1,4 @@
-/* ------------------------------------------------------------------
-   PORTFOLIO DATA
-   Edit titles, descriptions, tags, links and code snippets here.
-   Evidence images are loaded automatically from the paths below:
-   drop a file at the path and it replaces the dashed placeholder.
-   ------------------------------------------------------------------ */
+/* Portfolio content and media configuration. */
 
 window.PORTFOLIO_DATA = {
   meta: {
@@ -16,7 +11,7 @@ window.PORTFOLIO_DATA = {
     github: "",
     zhihu: "https://www.zhihu.com/people/vimice",
     artstation: "",
-    showEvidenceStatus: true,
+    showEvidenceStatus: false,
   },
 
   hero: {
@@ -40,7 +35,7 @@ window.PORTFOLIO_DATA = {
       cover: {
         type: "video",
         label: "数据表面 / 当前测试画面",
-        hint: "替换为 6–12 秒数据表面/数据流视频（16:9 MP4；卡片静帧使用 data-tide.jpg）",
+        hint: "8 秒数据表面实机画面（1600×900 MP4，30fps；卡片静帧使用 data-tide.jpg）",
         file: "assets/images/unity/data-tide.mp4",
         poster: "assets/images/unity/data-tide.jpg",
         alt: "Unity HDRP 数据潮汐材质的当前测试画面",
@@ -60,14 +55,14 @@ window.PORTFOLIO_DATA = {
       evidence: [
         {
           label: "Shader Graph / 数据网格",
-          hint: "Shader Graph、DDXY 抗锯齿或接触环节点",
+          hint: "DDXY / AA 宽度处理节点（Shader Graph）",
           file: "assets/images/unity/03-shadergraph.png",
           alt: "Shader Graph 数据表面节点截图",
         },
         {
           type: "video",
           label: "体素烟雾 / 开孔回填",
-          hint: "6–12 秒烟雾开孔/回填视频（MP4，1080p 内；静帧使用 voxel-smoke.jpg）",
+          hint: "7 秒开孔/回填过程：烟雾穿过格栅并落到下层（1600×900 MP4，30fps；静帧 voxel-smoke.jpg）",
           file: "assets/images/unity/voxel-smoke.mp4",
           poster: "assets/images/unity/voxel-smoke.jpg",
           alt: "Unity HDRP 体素烟雾原型视频",
